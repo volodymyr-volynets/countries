@@ -1,0 +1,22 @@
+{
+    "1": true,
+    "Blank": "Blank",
+    "Code": "Code",
+    "Delete": "Delete",
+    "Filter": "Filter",
+    "Format": "Format",
+    "Icon": "Icon",
+    "Inactive": "Inactive",
+    "ListColon": "List:",
+    "LuhnCheck": "Luhn Check",
+    "Name": "Name",
+    "Order": "Order",
+    "RegularExpression": "Regular Expression",
+    "Reset": "Reset",
+    "Save": "Save",
+    "SaveAndNew": "Save & New",
+    "Sort": "Sort",
+    "Submit": "Submit",
+    "TextSearch": "Text Search",
+    "ViewEdit": "View / Edit:"
+}

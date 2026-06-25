@@ -1,0 +1,18 @@
+{
+    "": "",
+    "CCExpirationMonths": "C/C Expiration Months",
+    "CCTypes": "C/C Types",
+    "Code": "Code",
+    "Code2Digits": "Code (2 digits)",
+    "Icon": "Icon",
+    "Inactive": "Inactive",
+    "LuhnCheck": "Luhn Check",
+    "MM": "MM",
+    "Name": "Name",
+    "OptimisticLock": "Optimistic Lock",
+    "Order": "Order",
+    "RegularExpression": "Regular Expression",
+    "TenantID": "Tenant #",
+    "Type": "Type",
+    "YesNo": "Yes / No"
+}

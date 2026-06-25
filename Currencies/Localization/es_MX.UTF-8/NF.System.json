@@ -1,0 +1,21 @@
+{
+    "CMCurrencies": "Monedas C/M",
+    "CYCommonCurrenciesTypes": "Monedas y tipos comunes C/Y",
+    "CYCurrencies": "Monedas C/Y",
+    "CYCurrencyManagement": "Gestión de divisas C/Y",
+    "CYOnlineRates": "Tarifas en línea de C/Y",
+    "CYOnlineRatesTask": "Tarifas en línea de C/Y (Tarea)",
+    "CYRates": "Tasas C/Y",
+    "CYTaskOnlineRates": "Tarifas de tareas en línea de C/Y",
+    "CYTypes": "Tipos C/Y",
+    "Currencies": "Monedas",
+    "CurrencyManagement": "Gestión de divisas",
+    "Global": "Global",
+    "OnlineRates": "Tarifas en línea",
+    "OnlineRatesTask": "Tarifas en línea (Tarea)",
+    "Operations": "Operaciones",
+    "Rates": "Tarifas",
+    "Tasks": "Tareas",
+    "Transactions": "Actas",
+    "Types": "Tipos"
+}

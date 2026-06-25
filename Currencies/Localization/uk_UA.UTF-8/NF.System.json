@@ -1,0 +1,21 @@
+{
+    "CMCurrencies": "Валюти C/M",
+    "CYCommonCurrenciesTypes": "Поширені валюти та типи C/Y",
+    "CYCurrencies": "Валюти C/Y",
+    "CYCurrencyManagement": "Управління валютою C/Y",
+    "CYOnlineRates": "Онлайн-тарифи C/Y",
+    "CYOnlineRatesTask": "Онлайн-ставки C/Y (завдання)",
+    "CYRates": "Курси C/Y",
+    "CYTaskOnlineRates": "C/Y Task Online Task",
+    "CYTypes": "Типи C/Y",
+    "Currencies": "Валюти",
+    "CurrencyManagement": "Управління валютою",
+    "Global": "Глобальний",
+    "OnlineRates": "Онлайн-тарифи",
+    "OnlineRatesTask": "Онлайн-тарифи (завдання)",
+    "Operations": "Операції",
+    "Rates": "Тарифи",
+    "Tasks": "Завдання",
+    "Transactions": "Транзакції",
+    "Types": "Типи"
+}

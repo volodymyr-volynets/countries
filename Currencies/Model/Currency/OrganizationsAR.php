@@ -1,19 +1,30 @@
 <?php
 
+/*
+ * This file is part of Numbers Framework.
+ *
+ * (c) Volodymyr Volynets <volodymyr.volynets@gmail.com>
+ *
+ * This source file is subject to the Apache 2.0 license that is bundled
+ * with this source code in the file LICENSE.
+ */
+
 namespace Numbers\Countries\Currencies\Model\Currency;
-class OrganizationsAR extends \Object\ActiveRecord {
 
+use Object\ActiveRecord;
 
-
+class OrganizationsAR extends ActiveRecord
+{
     /**
      * @var string
      */
-    public string $object_table_class = \Numbers\Countries\Currencies\Model\Currency\Organizations::class;
+    public string $object_table_class = Organizations::class;
 
     /**
      * @var array
      */
     public array $object_table_pk = ['cy_currorg_tenant_id','cy_currorg_currency_code','cy_currorg_organization_id'];
+
     /**
      * Tenant #
      *
@@ -23,13 +34,13 @@ class OrganizationsAR extends \Object\ActiveRecord {
      *
      * @var int|null Domain: tenant_id Type: integer
      */
-    public int|null $cy_currorg_tenant_id = NULL {
-                        get => $this->cy_currorg_tenant_id;
-                        set {
-                            $this->setFullPkAndFilledColumn('cy_currorg_tenant_id', $value);
-                            $this->cy_currorg_tenant_id = $value;
-                        }
-                    }
+    public int|null $cy_currorg_tenant_id = null {
+        get => $this->cy_currorg_tenant_id;
+        set {
+            $this->setFullPkAndFilledColumn('cy_currorg_tenant_id', $value);
+            $this->cy_currorg_tenant_id = $value;
+        }
+    }
 
     /**
      * Currency Code
@@ -41,12 +52,12 @@ class OrganizationsAR extends \Object\ActiveRecord {
      * @var string|null Domain: currency_code Type: char
      */
     public string|null $cy_currorg_currency_code = null {
-                        get => $this->cy_currorg_currency_code;
-                        set {
-                            $this->setFullPkAndFilledColumn('cy_currorg_currency_code', $value);
-                            $this->cy_currorg_currency_code = $value;
-                        }
-                    }
+        get => $this->cy_currorg_currency_code;
+        set {
+            $this->setFullPkAndFilledColumn('cy_currorg_currency_code', $value);
+            $this->cy_currorg_currency_code = $value;
+        }
+    }
 
     /**
      * Organization #
@@ -57,11 +68,11 @@ class OrganizationsAR extends \Object\ActiveRecord {
      *
      * @var int|null Domain: organization_id Type: integer
      */
-    public int|null $cy_currorg_organization_id = NULL {
-                        get => $this->cy_currorg_organization_id;
-                        set {
-                            $this->setFullPkAndFilledColumn('cy_currorg_organization_id', $value);
-                            $this->cy_currorg_organization_id = $value;
-                        }
-                    }
+    public int|null $cy_currorg_organization_id = null {
+        get => $this->cy_currorg_organization_id;
+        set {
+            $this->setFullPkAndFilledColumn('cy_currorg_organization_id', $value);
+            $this->cy_currorg_organization_id = $value;
+        }
+    }
 }
