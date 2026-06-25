@@ -177,7 +177,7 @@ class Addresses extends Table
             'row3' => [
                 'wg_address_city' => ['order' => 1, 'row_order' => 300, 'label_name' => 'City', 'domain' => 'city', 'null' => true, 'percent' => 50],
                 'wg_address_postal_code' => ['order' => 2, 'label_name' => 'Postal Code', 'domain' => 'postal_code', 'null' => true, 'percent' => 25],
-                '__decode' => ['order' => 3, 'label_name' => ' ', 'method' => 'button2', 'value' => 'Decode', 'icon' => 'far fa-handshake', 'onclick' => 'numbers_widgets_addresses_decode_postal_code(this); return false;']
+                '__decode' => ['order' => 3, 'label_name' => ' ', 'method' => 'button2', 'value' => 'Decode', 'icon' => 'fa-regular fa-handshake', 'onclick' => 'numbers_widgets_addresses_decode_postal_code(this); return false;']
             ],
             'row4' => [
                 'wg_address_country_code' => ['order' => 1, 'row_order' => 400, 'label_name' => 'Country', 'domain' => 'country_code', 'null' => true, 'percent' => 50, 'method' => 'select', 'options_model' => '\Numbers\Countries\Countries\Model\Countries::optionsActive', 'onchange' => 'this.form.submit();'],

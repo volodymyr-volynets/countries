@@ -1,19 +1,30 @@
 <?php
 
+/*
+ * This file is part of Numbers Framework.
+ *
+ * (c) Volodymyr Volynets <volodymyr.volynets@gmail.com>
+ *
+ * This source file is subject to the Apache 2.0 license that is bundled
+ * with this source code in the file LICENSE.
+ */
+
 namespace Numbers\Countries\Countries\Model;
-class ProvincesAR extends \Object\ActiveRecord {
 
+use Object\ActiveRecord;
 
-
+class ProvincesAR extends ActiveRecord
+{
     /**
      * @var string
      */
-    public string $object_table_class = \Numbers\Countries\Countries\Model\Provinces::class;
+    public string $object_table_class = Provinces::class;
 
     /**
      * @var array
      */
     public array $object_table_pk = ['cm_province_tenant_id','cm_province_country_code','cm_province_province_code'];
+
     /**
      * Tenant #
      *
@@ -23,13 +34,13 @@ class ProvincesAR extends \Object\ActiveRecord {
      *
      * @var int|null Domain: tenant_id Type: integer
      */
-    public int|null $cm_province_tenant_id = NULL {
-                        get => $this->cm_province_tenant_id;
-                        set {
-                            $this->setFullPkAndFilledColumn('cm_province_tenant_id', $value);
-                            $this->cm_province_tenant_id = $value;
-                        }
-                    }
+    public int|null $cm_province_tenant_id = null {
+        get => $this->cm_province_tenant_id;
+        set {
+            $this->setFullPkAndFilledColumn('cm_province_tenant_id', $value);
+            $this->cm_province_tenant_id = $value;
+        }
+    }
 
     /**
      * Country Code
@@ -41,12 +52,12 @@ class ProvincesAR extends \Object\ActiveRecord {
      * @var string|null Domain: country_code Type: char
      */
     public string|null $cm_province_country_code = null {
-                        get => $this->cm_province_country_code;
-                        set {
-                            $this->setFullPkAndFilledColumn('cm_province_country_code', $value);
-                            $this->cm_province_country_code = $value;
-                        }
-                    }
+        get => $this->cm_province_country_code;
+        set {
+            $this->setFullPkAndFilledColumn('cm_province_country_code', $value);
+            $this->cm_province_country_code = $value;
+        }
+    }
 
     /**
      * Province Code
@@ -58,12 +69,12 @@ class ProvincesAR extends \Object\ActiveRecord {
      * @var string|null Domain: province_code Type: varchar
      */
     public string|null $cm_province_province_code = null {
-                        get => $this->cm_province_province_code;
-                        set {
-                            $this->setFullPkAndFilledColumn('cm_province_province_code', $value);
-                            $this->cm_province_province_code = $value;
-                        }
-                    }
+        get => $this->cm_province_province_code;
+        set {
+            $this->setFullPkAndFilledColumn('cm_province_province_code', $value);
+            $this->cm_province_province_code = $value;
+        }
+    }
 
     /**
      * Name
@@ -75,12 +86,12 @@ class ProvincesAR extends \Object\ActiveRecord {
      * @var string|null Domain: name Type: varchar
      */
     public string|null $cm_province_name = null {
-                        get => $this->cm_province_name;
-                        set {
-                            $this->setFullPkAndFilledColumn('cm_province_name', $value);
-                            $this->cm_province_name = $value;
-                        }
-                    }
+        get => $this->cm_province_name;
+        set {
+            $this->setFullPkAndFilledColumn('cm_province_name', $value);
+            $this->cm_province_name = $value;
+        }
+    }
 
     /**
      * Inactive
@@ -92,10 +103,10 @@ class ProvincesAR extends \Object\ActiveRecord {
      * @var int|null Type: boolean
      */
     public int|null $cm_province_inactive = 0 {
-                        get => $this->cm_province_inactive;
-                        set {
-                            $this->setFullPkAndFilledColumn('cm_province_inactive', $value);
-                            $this->cm_province_inactive = $value;
-                        }
-                    }
+        get => $this->cm_province_inactive;
+        set {
+            $this->setFullPkAndFilledColumn('cm_province_inactive', $value);
+            $this->cm_province_inactive = $value;
+        }
+    }
 }

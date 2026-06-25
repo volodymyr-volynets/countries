@@ -1,19 +1,30 @@
 <?php
 
+/*
+ * This file is part of Numbers Framework.
+ *
+ * (c) Volodymyr Volynets <volodymyr.volynets@gmail.com>
+ *
+ * This source file is subject to the Apache 2.0 license that is bundled
+ * with this source code in the file LICENSE.
+ */
+
 namespace Numbers\Countries\Currencies\Model;
-class CurrenciesAR extends \Object\ActiveRecord {
 
+use Object\ActiveRecord;
 
-
+class CurrenciesAR extends ActiveRecord
+{
     /**
      * @var string
      */
-    public string $object_table_class = \Numbers\Countries\Currencies\Model\Currencies::class;
+    public string $object_table_class = Currencies::class;
 
     /**
      * @var array
      */
     public array $object_table_pk = ['cy_currency_tenant_id','cy_currency_code'];
+
     /**
      * Tenant #
      *
@@ -23,13 +34,13 @@ class CurrenciesAR extends \Object\ActiveRecord {
      *
      * @var int|null Domain: tenant_id Type: integer
      */
-    public int|null $cy_currency_tenant_id = NULL {
-                        get => $this->cy_currency_tenant_id;
-                        set {
-                            $this->setFullPkAndFilledColumn('cy_currency_tenant_id', $value);
-                            $this->cy_currency_tenant_id = $value;
-                        }
-                    }
+    public int|null $cy_currency_tenant_id = null {
+        get => $this->cy_currency_tenant_id;
+        set {
+            $this->setFullPkAndFilledColumn('cy_currency_tenant_id', $value);
+            $this->cy_currency_tenant_id = $value;
+        }
+    }
 
     /**
      * Currency Code
@@ -41,12 +52,12 @@ class CurrenciesAR extends \Object\ActiveRecord {
      * @var string|null Domain: currency_code Type: char
      */
     public string|null $cy_currency_code = null {
-                        get => $this->cy_currency_code;
-                        set {
-                            $this->setFullPkAndFilledColumn('cy_currency_code', $value);
-                            $this->cy_currency_code = $value;
-                        }
-                    }
+        get => $this->cy_currency_code;
+        set {
+            $this->setFullPkAndFilledColumn('cy_currency_code', $value);
+            $this->cy_currency_code = $value;
+        }
+    }
 
     /**
      * Name
@@ -58,12 +69,12 @@ class CurrenciesAR extends \Object\ActiveRecord {
      * @var string|null Domain: name Type: varchar
      */
     public string|null $cy_currency_name = null {
-                        get => $this->cy_currency_name;
-                        set {
-                            $this->setFullPkAndFilledColumn('cy_currency_name', $value);
-                            $this->cy_currency_name = $value;
-                        }
-                    }
+        get => $this->cy_currency_name;
+        set {
+            $this->setFullPkAndFilledColumn('cy_currency_name', $value);
+            $this->cy_currency_name = $value;
+        }
+    }
 
     /**
      * Symbol
@@ -75,12 +86,12 @@ class CurrenciesAR extends \Object\ActiveRecord {
      * @var string|null Domain: name Type: varchar
      */
     public string|null $cy_currency_symbol = null {
-                        get => $this->cy_currency_symbol;
-                        set {
-                            $this->setFullPkAndFilledColumn('cy_currency_symbol', $value);
-                            $this->cy_currency_symbol = $value;
-                        }
-                    }
+        get => $this->cy_currency_symbol;
+        set {
+            $this->setFullPkAndFilledColumn('cy_currency_symbol', $value);
+            $this->cy_currency_symbol = $value;
+        }
+    }
 
     /**
      * Fraction Digits
@@ -92,12 +103,12 @@ class CurrenciesAR extends \Object\ActiveRecord {
      * @var int|null Domain: fraction_digits Type: smallint
      */
     public int|null $cy_currency_fraction_digits = 2 {
-                        get => $this->cy_currency_fraction_digits;
-                        set {
-                            $this->setFullPkAndFilledColumn('cy_currency_fraction_digits', $value);
-                            $this->cy_currency_fraction_digits = $value;
-                        }
-                    }
+        get => $this->cy_currency_fraction_digits;
+        set {
+            $this->setFullPkAndFilledColumn('cy_currency_fraction_digits', $value);
+            $this->cy_currency_fraction_digits = $value;
+        }
+    }
 
     /**
      * Inactive
@@ -109,12 +120,12 @@ class CurrenciesAR extends \Object\ActiveRecord {
      * @var int|null Type: boolean
      */
     public int|null $cy_currency_inactive = 0 {
-                        get => $this->cy_currency_inactive;
-                        set {
-                            $this->setFullPkAndFilledColumn('cy_currency_inactive', $value);
-                            $this->cy_currency_inactive = $value;
-                        }
-                    }
+        get => $this->cy_currency_inactive;
+        set {
+            $this->setFullPkAndFilledColumn('cy_currency_inactive', $value);
+            $this->cy_currency_inactive = $value;
+        }
+    }
 
     /**
      * Optimistic Lock
@@ -126,10 +137,10 @@ class CurrenciesAR extends \Object\ActiveRecord {
      * @var string|null Domain: optimistic_lock Type: timestamp
      */
     public string|null $cy_currency_optimistic_lock = 'now()' {
-                        get => $this->cy_currency_optimistic_lock;
-                        set {
-                            $this->setFullPkAndFilledColumn('cy_currency_optimistic_lock', $value);
-                            $this->cy_currency_optimistic_lock = $value;
-                        }
-                    }
+        get => $this->cy_currency_optimistic_lock;
+        set {
+            $this->setFullPkAndFilledColumn('cy_currency_optimistic_lock', $value);
+            $this->cy_currency_optimistic_lock = $value;
+        }
+    }
 }

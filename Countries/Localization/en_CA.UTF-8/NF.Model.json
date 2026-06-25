@@ -8,6 +8,8 @@
     "City": "City",
     "Code": "Code",
     "Code3": "Code(3)",
+    "Coordinate": "Coordinate",
+    "Country": "Country",
     "CountryCode": "Country Code",
     "Global": "Global",
     "Inactive": "Inactive",
@@ -15,10 +17,14 @@
     "Longitude": "Longitude",
     "Name": "Name",
     "Number": "Number",
+    "Organization": "Organization",
     "OrganizationID": "Organization #",
     "PostalCode": "Postal Code",
+    "Province": "Province",
     "ProvinceCode": "Province Code",
     "RegionID": "Region #",
     "SubRegionID": "Sub Region #",
-    "TenantID": "Tenant #"
+    "TenantID": "Tenant #",
+    "Type": "Type",
+    "YesNo": "Yes / No"
 }
