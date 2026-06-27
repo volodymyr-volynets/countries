@@ -1,14 +1,24 @@
 <?php
 
+/*
+ * This file is part of Numbers Framework.
+ *
+ * (c) Volodymyr Volynets <volodymyr.volynets@gmail.com>
+ *
+ * This source file is subject to the Apache 2.0 license that is bundled
+ * with this source code in the file LICENSE.
+ */
+
 namespace Numbers\Countries\Countries\Model;
-class RegionsAR extends \Object\ActiveRecord {
 
+use Object\ActiveRecord;
 
-
+class RegionsAR extends ActiveRecord
+{
     /**
      * @var string
      */
-    public string $object_table_class = \Numbers\Countries\Countries\Model\Regions::class;
+    public string $object_table_class = Regions::class;
 
     /**
      * @var array
@@ -23,13 +33,13 @@ class RegionsAR extends \Object\ActiveRecord {
      *
      * @var int|null Domain: tenant_id Type: integer
      */
-    public int|null $cm_region_tenant_id = NULL {
-                        get => $this->cm_region_tenant_id;
-                        set {
-                            $this->setFullPkAndFilledColumn('cm_region_tenant_id', $value);
-                            $this->cm_region_tenant_id = $value;
-                        }
-                    }
+    public int|null $cm_region_tenant_id = null {
+        get => $this->cm_region_tenant_id;
+        set {
+            $this->setFullPkAndFilledColumn('cm_region_tenant_id', $value);
+            $this->cm_region_tenant_id = $value;
+        }
+    }
 
     /**
      * Region #
@@ -40,13 +50,13 @@ class RegionsAR extends \Object\ActiveRecord {
      *
      * @var int|null Domain: country_number Type: smallint
      */
-    public int|null $cm_region_id = NULL {
-                        get => $this->cm_region_id;
-                        set {
-                            $this->setFullPkAndFilledColumn('cm_region_id', $value);
-                            $this->cm_region_id = $value;
-                        }
-                    }
+    public int|null $cm_region_id = null {
+        get => $this->cm_region_id;
+        set {
+            $this->setFullPkAndFilledColumn('cm_region_id', $value);
+            $this->cm_region_id = $value;
+        }
+    }
 
     /**
      * Name
@@ -58,12 +68,12 @@ class RegionsAR extends \Object\ActiveRecord {
      * @var string|null Domain: name Type: varchar
      */
     public string|null $cm_region_name = null {
-                        get => $this->cm_region_name;
-                        set {
-                            $this->setFullPkAndFilledColumn('cm_region_name', $value);
-                            $this->cm_region_name = $value;
-                        }
-                    }
+        get => $this->cm_region_name;
+        set {
+            $this->setFullPkAndFilledColumn('cm_region_name', $value);
+            $this->cm_region_name = $value;
+        }
+    }
 
     /**
      * Inactive
@@ -75,10 +85,10 @@ class RegionsAR extends \Object\ActiveRecord {
      * @var int|null Type: boolean
      */
     public int|null $cm_region_inactive = 0 {
-                        get => $this->cm_region_inactive;
-                        set {
-                            $this->setFullPkAndFilledColumn('cm_region_inactive', $value);
-                            $this->cm_region_inactive = $value;
-                        }
-                    }
+        get => $this->cm_region_inactive;
+        set {
+            $this->setFullPkAndFilledColumn('cm_region_inactive', $value);
+            $this->cm_region_inactive = $value;
+        }
+    }
 }
