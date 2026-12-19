@@ -34,6 +34,12 @@ class Rates extends Table
         'cy_currrate_home_currency_code' => ['name' => 'Home Currency', 'domain' => 'currency_code'],
         'cy_currrate_rate' => ['name' => 'Rate', 'domain' => 'currency_rate'],
         'cy_currrate_provider_name' => ['name' => 'Provider Name', 'domain' => 'name', 'null' => true],
+        // assignee
+        'cy_currrate_assignee_module_code' => ['name' => 'Module Code', 'domain' => 'module_code', 'null' => true],
+        'cy_currrate_assignee_um_user_id' => ['name' => 'Assignee User #', 'domain' => 'user_id', 'null' => true],
+        'cy_currrate_assignee_reference' => ['name' => 'Assignee Reference', 'domain' => 'reference', 'null' => true],
+        'cy_currrate_assignee_name' => ['name' => 'Assignee Name', 'domain' => 'name', 'null' => true],
+        // other
         'cy_currrate_inactive' => ['name' => 'Inactive', 'type' => 'boolean']
     ];
     public $constraints = [
@@ -56,6 +62,18 @@ class Rates extends Table
             'columns' => ['cy_currrate_tenant_id', 'cy_currrate_home_currency_code'],
             'foreign_model' => '\Numbers\Countries\Currencies\Model\Currencies',
             'foreign_columns' => ['cy_currency_tenant_id', 'cy_currency_code']
+        ],
+        'cy_currrate_assignee_um_user_id_fk' => [
+            'type' => 'fk',
+            'columns' => ['cy_currrate_tenant_id', 'cy_currrate_assignee_um_user_id'],
+            'foreign_model' => '\Numbers\Users\Users\Model\Users',
+            'foreign_columns' => ['um_user_tenant_id', 'um_user_id']
+        ],
+        'cy_currrate_assignee_module_code_fk' => [
+            'type' => 'fk',
+            'columns' => ['cy_currrate_assignee_module_code'],
+            'foreign_model' => '\Numbers\Backend\System\Modules\Model\Modules',
+            'foreign_columns' => ['sm_module_code']
         ]
     ];
     public $indexes = [];

@@ -111,6 +111,40 @@ class CurrenciesAR extends ActiveRecord
     }
 
     /**
+     * Thousand Separator
+     *
+     *
+     *
+     * {domain{short_code}}
+     *
+     * @var string|null Domain: short_code Type: varchar
+     */
+    public string|null $cy_currency_thousand_separator = ',' {
+        get => $this->cy_currency_thousand_separator;
+        set {
+            $this->setFullPkAndFilledColumn('cy_currency_thousand_separator', $value);
+            $this->cy_currency_thousand_separator = $value;
+        }
+    }
+
+    /**
+     * Decimal Separator
+     *
+     *
+     *
+     * {domain{short_code}}
+     *
+     * @var string|null Domain: short_code Type: varchar
+     */
+    public string|null $cy_currency_decimal_separator = '.' {
+        get => $this->cy_currency_decimal_separator;
+        set {
+            $this->setFullPkAndFilledColumn('cy_currency_decimal_separator', $value);
+            $this->cy_currency_decimal_separator = $value;
+        }
+    }
+
+    /**
      * Inactive
      *
      *
