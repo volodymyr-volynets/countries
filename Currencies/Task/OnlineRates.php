@@ -26,6 +26,9 @@ class OnlineRates extends Task
             'error' => [],
             'data' => []
         ];
+        if (empty($parameters['datetime'])) {
+            $parameters['datetime'] = \Format::now('datetime');
+        }
         // load provider
         $model = new Providers();
         $provider_data = $model->get([
@@ -47,13 +50,13 @@ class OnlineRates extends Task
             $v['cy_currrate_currency_type'] = $parameters['cy_currrate_currency_type'];
             $v['cy_currrate_provider_name'] = $parameters['cy_currrate_provider_name'];
             $v['\Numbers\Countries\Currencies\Model\Rate\Organizations'] = [
-                $parameters['organization_1'] => $parameters['organization_1']
+                $parameters['organization_1'] => ['cy_curateorg_organization_id' => $parameters['organization_1']]
             ];
             if (!empty($parameters['organization_2'])) {
-                $v['\Numbers\Countries\Currencies\Model\Rate\Organizations'][$parameters['organization_2']] = $parameters['organization_2'];
+                $v['\Numbers\Countries\Currencies\Model\Rate\Organizations'][$parameters['organization_2']] = ['cy_curateorg_organization_id' => $parameters['organization_2']];
             }
             if (!empty($parameters['organization_3'])) {
-                $v['\Numbers\Countries\Currencies\Model\Rate\Organizations'][$parameters['organization_3']] = $parameters['organization_3'];
+                $v['\Numbers\Countries\Currencies\Model\Rate\Organizations'][$parameters['organization_3']] = ['cy_curateorg_organization_id' => $parameters['organization_3']];
             }
             $data[] = $v;
         }

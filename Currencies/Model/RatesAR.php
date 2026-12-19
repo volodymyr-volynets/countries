@@ -162,6 +162,74 @@ class RatesAR extends ActiveRecord
     }
 
     /**
+     * Module Code
+     *
+     *
+     *
+     * {domain{module_code}}
+     *
+     * @var string|null Domain: module_code Type: char
+     */
+    public string|null $cy_currrate_assignee_module_code = null {
+        get => $this->cy_currrate_assignee_module_code;
+        set {
+            $this->setFullPkAndFilledColumn('cy_currrate_assignee_module_code', $value);
+            $this->cy_currrate_assignee_module_code = $value;
+        }
+    }
+
+    /**
+     * Assignee User #
+     *
+     *
+     *
+     * {domain{user_id}}
+     *
+     * @var int|null Domain: user_id Type: bigint
+     */
+    public int|null $cy_currrate_assignee_um_user_id = null {
+        get => $this->cy_currrate_assignee_um_user_id;
+        set {
+            $this->setFullPkAndFilledColumn('cy_currrate_assignee_um_user_id', $value);
+            $this->cy_currrate_assignee_um_user_id = $value;
+        }
+    }
+
+    /**
+     * Assignee Reference
+     *
+     *
+     *
+     * {domain{reference}}
+     *
+     * @var string|null Domain: reference Type: varchar
+     */
+    public string|null $cy_currrate_assignee_reference = null {
+        get => $this->cy_currrate_assignee_reference;
+        set {
+            $this->setFullPkAndFilledColumn('cy_currrate_assignee_reference', $value);
+            $this->cy_currrate_assignee_reference = $value;
+        }
+    }
+
+    /**
+     * Assignee Name
+     *
+     *
+     *
+     * {domain{name}}
+     *
+     * @var string|null Domain: name Type: varchar
+     */
+    public string|null $cy_currrate_assignee_name = null {
+        get => $this->cy_currrate_assignee_name;
+        set {
+            $this->setFullPkAndFilledColumn('cy_currrate_assignee_name', $value);
+            $this->cy_currrate_assignee_name = $value;
+        }
+    }
+
+    /**
      * Inactive
      *
      *

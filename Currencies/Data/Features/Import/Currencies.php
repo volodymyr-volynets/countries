@@ -21,7 +21,8 @@ class Currencies extends Import
             'options' => [
                 'pk' => ['cy_currency_tenant_id', 'cy_currency_code'],
                 'model' => '\Numbers\Countries\Currencies\Model\Currencies',
-                'method' => 'save_insert_new'
+                'method' => 'save_insert_new',
+                'tenants_mode' => 'everyone',
             ],
             'data' => []
         ],
@@ -29,7 +30,8 @@ class Currencies extends Import
             'options' => [
                 'pk' => ['cy_currtype_tenant_id', 'cy_currtype_code'],
                 'model' => '\Numbers\Countries\Currencies\Model\Types',
-                'method' => 'save_insert_new'
+                'method' => 'save_insert_new',
+                'tenants_mode' => 'everyone',
             ],
             'data' => [
                 [
@@ -73,7 +75,9 @@ class Currencies extends Import
                     'cy_currency_name' => $v[1],
                     'cy_currency_symbol' => $v[2],
                     'cy_currency_fraction_digits' => (int) $v[3],
-                    'cy_currency_inactive' => (int) $v[4]
+                    'cy_currency_thousand_separator' => $v[4],
+                    'cy_currency_decimal_separator' => $v[5],
+                    'cy_currency_inactive' => (int) $v[6]
                 ];
             }
         }
