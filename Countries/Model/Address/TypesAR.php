@@ -1,14 +1,24 @@
 <?php
 
+/*
+ * This file is part of Numbers Framework.
+ *
+ * (c) Volodymyr Volynets <volodymyr.volynets@gmail.com>
+ *
+ * This source file is subject to the Apache 2.0 license that is bundled
+ * with this source code in the file LICENSE.
+ */
+
 namespace Numbers\Countries\Countries\Model\Address;
-class TypesAR extends \Object\ActiveRecord {
 
+use Object\ActiveRecord;
 
-
+class TypesAR extends ActiveRecord
+{
     /**
      * @var string
      */
-    public string $object_table_class = \Numbers\Countries\Countries\Model\Address\Types::class;
+    public string $object_table_class = Types::class;
 
     /**
      * @var array
@@ -23,13 +33,13 @@ class TypesAR extends \Object\ActiveRecord {
      *
      * @var int|null Domain: tenant_id Type: integer
      */
-    public int|null $cm_addrtype_tenant_id = NULL {
-                        get => $this->cm_addrtype_tenant_id;
-                        set {
-                            $this->setFullPkAndFilledColumn('cm_addrtype_tenant_id', $value);
-                            $this->cm_addrtype_tenant_id = $value;
-                        }
-                    }
+    public int|null $cm_addrtype_tenant_id = null {
+        get => $this->cm_addrtype_tenant_id;
+        set {
+            $this->setFullPkAndFilledColumn('cm_addrtype_tenant_id', $value);
+            $this->cm_addrtype_tenant_id = $value;
+        }
+    }
 
     /**
      * Code
@@ -41,12 +51,12 @@ class TypesAR extends \Object\ActiveRecord {
      * @var string|null Domain: type_code Type: varchar
      */
     public string|null $cm_addrtype_code = null {
-                        get => $this->cm_addrtype_code;
-                        set {
-                            $this->setFullPkAndFilledColumn('cm_addrtype_code', $value);
-                            $this->cm_addrtype_code = $value;
-                        }
-                    }
+        get => $this->cm_addrtype_code;
+        set {
+            $this->setFullPkAndFilledColumn('cm_addrtype_code', $value);
+            $this->cm_addrtype_code = $value;
+        }
+    }
 
     /**
      * Name
@@ -58,12 +68,12 @@ class TypesAR extends \Object\ActiveRecord {
      * @var string|null Domain: name Type: varchar
      */
     public string|null $cm_addrtype_name = null {
-                        get => $this->cm_addrtype_name;
-                        set {
-                            $this->setFullPkAndFilledColumn('cm_addrtype_name', $value);
-                            $this->cm_addrtype_name = $value;
-                        }
-                    }
+        get => $this->cm_addrtype_name;
+        set {
+            $this->setFullPkAndFilledColumn('cm_addrtype_name', $value);
+            $this->cm_addrtype_name = $value;
+        }
+    }
 
     /**
      * Global
@@ -75,12 +85,12 @@ class TypesAR extends \Object\ActiveRecord {
      * @var int|null Type: boolean
      */
     public int|null $cm_addrtype_global = 0 {
-                        get => $this->cm_addrtype_global;
-                        set {
-                            $this->setFullPkAndFilledColumn('cm_addrtype_global', $value);
-                            $this->cm_addrtype_global = $value;
-                        }
-                    }
+        get => $this->cm_addrtype_global;
+        set {
+            $this->setFullPkAndFilledColumn('cm_addrtype_global', $value);
+            $this->cm_addrtype_global = $value;
+        }
+    }
 
     /**
      * Inactive
@@ -92,10 +102,10 @@ class TypesAR extends \Object\ActiveRecord {
      * @var int|null Type: boolean
      */
     public int|null $cm_addrtype_inactive = 0 {
-                        get => $this->cm_addrtype_inactive;
-                        set {
-                            $this->setFullPkAndFilledColumn('cm_addrtype_inactive', $value);
-                            $this->cm_addrtype_inactive = $value;
-                        }
-                    }
+        get => $this->cm_addrtype_inactive;
+        set {
+            $this->setFullPkAndFilledColumn('cm_addrtype_inactive', $value);
+            $this->cm_addrtype_inactive = $value;
+        }
+    }
 }
